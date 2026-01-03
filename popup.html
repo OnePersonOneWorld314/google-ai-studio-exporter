@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Studio Exporter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="card">
+    <header>
+      <h1>AI Studio Exporter</h1>
+      <p class="subtitle">Extract your creative dialogue</p>
+    </header>
+
+    <div class="options">
+      <div class="option-group">
+        <label for="format">Export Format</label>
+        <select id="format">
+          <option value="markdown">Markdown (.md)</option>
+          <option value="json">JSON (.json)</option>
+          <option value="text">Plain Text (.txt)</option>
+        </select>
+      </div>
+
+      <div class="option-group toggle-group">
+        <div class="toggle-info">
+          <span class="label">Include System Instructions</span>
+          <span class="description">Export system prompt if available</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="include-system-instructions" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+
+      <div class="option-group toggle-group">
+        <div class="toggle-info">
+          <span class="label">Include Page URL</span>
+          <span class="description">Add link to the conversation</span>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="include-url" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+    </div>
+
+    <button id="export-btn" class="primary-btn">
+      <span class="btn-text">Export Now</span>
+      <div class="loader" id="loader"></div>
+    </button>
+
+    <div id="status-msg" class="status-msg"></div>
+
+    <footer>
+      <p>v2.4 • Designed for Google AI Studio</p>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+
+</html>

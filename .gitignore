@@ -1,0 +1,10 @@
+# Python temporary scripts
+*.py
+# IDE files
+.vscode/
+.idea/
+# OS files
+Thumbs.db
+Desktop.ini
+# Git artifacts
+.git/
